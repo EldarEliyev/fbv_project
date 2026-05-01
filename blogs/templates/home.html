@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog Saytı</title>
+</head>
+<body>
+    <h1>{{ welcome_msg }}</h1>
+    <hr>
+    <ul>
+        {% for post in post_list %}
+            <li>
+                <strong>{{ post.title }}</strong>: {{ post.content }}
+            </li>
+        {% empty %}
+            <p>Hələ ki, yazı yoxdur.</p>
+        {% endfor %}
+    </ul>
+</body>
+</html>
